@@ -1,0 +1,4 @@
+interface:
+  display_name: "超级小艺剪辑"
+  short_description: "给口播配实操画面和字幕，默认保留原声，按需精剪并交付 4K 成片"
+  default_prompt: "使用 $xiao-yi-video-editing 给这段口播配画面，默认保留原声和停顿。只有我明确要求精剪时，才改动口播。"
